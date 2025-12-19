@@ -1,0 +1,1 @@
+# gan-plugin-manager
